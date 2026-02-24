@@ -1,0 +1,151 @@
+[
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "price": 106.66,
+    "estimated_value": 100,
+    "real_value": 106.66,
+    "diff_percentage": "6.66"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "price": 135.79,
+    "estimated_value": 100,
+    "real_value": 135.79,
+    "diff_percentage": "35.79"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "price": 94.95,
+    "estimated_value": 100,
+    "real_value": 94.95,
+    "diff_percentage": "-5.05"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "price": 80.29,
+    "estimated_value": 100,
+    "real_value": 80.29,
+    "diff_percentage": "-19.71"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "price": 142.76,
+    "estimated_value": 100,
+    "real_value": 142.76,
+    "diff_percentage": "42.76"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 23709.84,
+    "estimated_value": 26080.82,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-16",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 23900.11,
+    "estimated_value": 26290.12,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-17",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 23882.82,
+    "estimated_value": 26271.1,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-21",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 23773.64,
+    "estimated_value": 26151,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "timestamp": "2026-02-21T07:02:40.396Z",
+    "price": 0.4,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": null
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "DIAL",
+    "name": "Dialog Axiata",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  }
+]

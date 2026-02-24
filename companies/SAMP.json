@@ -1,0 +1,168 @@
+[
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "price": 102.69,
+    "estimated_value": 100,
+    "real_value": 102.69,
+    "diff_percentage": "2.69"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "price": 137.88,
+    "estimated_value": 100,
+    "real_value": 137.88,
+    "diff_percentage": "37.88"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "price": 75.3,
+    "estimated_value": 100,
+    "real_value": 75.3,
+    "diff_percentage": "-24.70"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "price": 98.41,
+    "estimated_value": 100,
+    "real_value": 98.41,
+    "diff_percentage": "-1.59"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "price": 100.02,
+    "estimated_value": 100,
+    "real_value": 100.02,
+    "diff_percentage": "0.02"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 23709.84,
+    "estimated_value": 26080.82,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-16",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 23900.11,
+    "estimated_value": 26290.12,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-17",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 23882.82,
+    "estimated_value": 26271.1,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-21",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 23773.64,
+    "estimated_value": 26151,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "timestamp": "2026-02-21T07:02:17.055Z",
+    "price": 0.4,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": null
+  },
+  {
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "timestamp": "2026-02-21T07:06:39.576Z",
+    "price": null,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": "Price not found - check debug HTML in cache/"
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "SAMP",
+    "name": "Sampath Bank PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "SAMP",
+    "name": "Sampath Bank PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "SAMP",
+    "name": "Sampath Bank PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "SAMP",
+    "name": "Sampath Bank",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  }
+]

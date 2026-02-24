@@ -1,0 +1,11 @@
+[Unit]
+Description=Run CSE Analysis Daily on Weekdays
+Requires=cse-analysis.service
+
+[Timer]
+OnCalendar=*-*-* 07:00:00 UTC
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

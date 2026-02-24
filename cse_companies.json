@@ -1,0 +1,183 @@
+{
+  "description": "Major companies listed on the Colombo Stock Exchange (CSE)",
+  "lastUpdated": "2026-02-24",
+  "companies": [
+    {
+      "symbol": "JKH",
+      "ticker": "JKH.N0000",
+      "name": "John Keells Holdings PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "Large-Cap",
+      "description": "Sri Lanka's largest conglomerate across transport, property, consumer, leisure, and IT"
+    },
+    {
+      "symbol": "COMB",
+      "ticker": "COMB.N0000",
+      "name": "Commercial Bank of Ceylon PLC",
+      "sector": "Banking & Finance",
+      "category": "Large-Cap",
+      "description": "Major banking institution with broad retail and corporate base"
+    },
+    {
+      "symbol": "CTC",
+      "ticker": "CTC.N0000",
+      "name": "Ceylon Tobacco Company PLC",
+      "sector": "Consumer Staples",
+      "category": "Large-Cap",
+      "description": "Large tobacco producer with high dividend yield historically"
+    },
+    {
+      "symbol": "DIAL",
+      "ticker": "DIAL.N0000",
+      "name": "Dialog Axiata PLC",
+      "sector": "Telecommunications",
+      "category": "Large-Cap",
+      "description": "Leading telecom provider in Sri Lanka"
+    },
+    {
+      "symbol": "LOLC",
+      "ticker": "LOLC.N0000",
+      "name": "LOLC Holdings PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "Large-Cap",
+      "description": "Diversified conglomerate with finance, agriculture, leisure and energy operations"
+    },
+    {
+      "symbol": "DIST",
+      "ticker": "DIST.N0000",
+      "name": "Distilleries Company of Sri Lanka PLC",
+      "sector": "Beverages & Spirits",
+      "category": "Large-Cap",
+      "description": "Major beverages and spirits company"
+    },
+    {
+      "symbol": "HNB",
+      "ticker": "HNB.N0000",
+      "name": "Hatton National Bank PLC",
+      "sector": "Banking & Finance",
+      "category": "Large-Cap",
+      "description": "Well-known commercial bank"
+    },
+    {
+      "symbol": "MELS",
+      "ticker": "MELS.N0000",
+      "name": "Melstacorp PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "Large-Cap",
+      "description": "Diversified beverages, property, shipping and logistics group"
+    },
+    {
+      "symbol": "CARG",
+      "ticker": "CARG.N0000",
+      "name": "Cargills (Ceylon) PLC",
+      "sector": "Retail & Food Distribution",
+      "category": "Large-Cap",
+      "description": "Retail and food distribution leader"
+    },
+    {
+      "symbol": "SAMP",
+      "ticker": "SAMP.N0000",
+      "name": "Sampath Bank PLC",
+      "sector": "Banking & Finance",
+      "category": "Large-Cap",
+      "description": "Prominent retail and corporate bank"
+    },
+    {
+      "symbol": "HAYL",
+      "ticker": "HAYL.N0000",
+      "name": "Hayleys PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "Large-Cap",
+      "description": "Diversified conglomerate across plantations, consumer products, logistics, etc."
+    },
+    {
+      "symbol": "SLTL",
+      "ticker": "SLTL.N0000",
+      "name": "Sri Lanka Telecom PLC",
+      "sector": "Telecommunications",
+      "category": "Large-Cap",
+      "description": "Core telecom operator"
+    },
+    {
+      "symbol": "AEL",
+      "ticker": "AEL.N0000",
+      "name": "Access Engineering PLC",
+      "sector": "Construction & Engineering",
+      "category": "SL20 Index",
+      "description": "Engineering and construction company"
+    },
+    {
+      "symbol": "CFIN",
+      "ticker": "CFIN.N0000",
+      "name": "Central Finance Company PLC",
+      "sector": "Finance",
+      "category": "SL20 Index",
+      "description": "Non-banking financial institution"
+    },
+    {
+      "symbol": "DFCC",
+      "ticker": "DFCC.N0000",
+      "name": "DFCC Bank PLC",
+      "sector": "Banking & Finance",
+      "category": "SL20 Index",
+      "description": "Development finance and commercial bank"
+    },
+    {
+      "symbol": "HEM",
+      "ticker": "HEM.N0000",
+      "name": "Hemas Holdings PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "SL20 Index",
+      "description": "Healthcare, consumer, leisure and logistics"
+    },
+    {
+      "symbol": "LFIN",
+      "ticker": "LFIN.N0000",
+      "name": "LB Finance PLC",
+      "sector": "Finance",
+      "category": "SL20 Index",
+      "description": "Non-banking financial institution"
+    },
+    {
+      "symbol": "NTB",
+      "ticker": "NTB.N0000",
+      "name": "Nations Trust Bank PLC",
+      "sector": "Banking & Finance",
+      "category": "SL20 Index",
+      "description": "Commercial bank with digital banking focus"
+    },
+    {
+      "symbol": "PLC",
+      "ticker": "PLC.N0000",
+      "name": "People's Leasing & Finance PLC",
+      "sector": "Finance",
+      "category": "SL20 Index",
+      "description": "Leasing and finance company"
+    },
+    {
+      "symbol": "VONE",
+      "ticker": "VONE.N0000",
+      "name": "Vallibel One PLC",
+      "sector": "Diversified Conglomerate",
+      "category": "SL20 Index",
+      "description": "Diversified holdings across multiple sectors"
+    }
+  ],
+  "sectors": [
+    "Banking & Finance",
+    "Diversified Conglomerate",
+    "Telecommunications",
+    "Consumer Staples",
+    "Beverages & Spirits",
+    "Retail & Food Distribution",
+    "Construction & Engineering",
+    "Finance",
+    "Healthcare",
+    "Leisure & Tourism"
+  ],
+  "categories": [
+    "Large-Cap",
+    "Mid-Cap",
+    "SL20 Index"
+  ]
+}

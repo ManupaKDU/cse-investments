@@ -1,0 +1,21 @@
+[Unit]
+Description=CSE Daily Investment Analysis Report
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=manupa
+Group=manupa
+WorkingDirectory=/home/manupa/Openclawprojects/cse-investments
+ExecStart=/usr/bin/node /home/manupa/Openclawprojects/cse-investments/track_cse_daily.js
+Environment="TELEGRAM_BOT_TOKEN=8491533185:AAFyzBwNe0CBsrj6SOJiGgJy8A9aH0RO884"
+Environment="TELEGRAM_CHAT_ID=1981444279"
+Environment="CHROME_PATH=/usr/bin/google-chrome"
+Environment="DECISION_API_URL=http://localhost:1337/chat"
+StandardOutput=append:/home/manupa/Openclawprojects/cse-investments/cron.log
+StandardError=append:/home/manupa/Openclawprojects/cse-investments/cron.log
+TimeoutStartSec=1800
+
+[Install]
+WantedBy=multi-user.target

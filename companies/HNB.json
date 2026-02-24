@@ -1,0 +1,39 @@
+[
+  {
+    "symbol": "HNB",
+    "name": "Hatton National Bank",
+    "timestamp": "2026-02-21T07:02:52.271Z",
+    "price": 0.4,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": null
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "HNB",
+    "name": "Hatton National Bank",
+    "price": 0.4,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "HNB",
+    "name": "Hatton National Bank",
+    "price": 0.4,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  }
+]

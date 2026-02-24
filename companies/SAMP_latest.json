@@ -1,0 +1,17 @@
+{
+  "symbol": "SAMP",
+  "name": "Sampath Bank",
+  "timestamp": "2026-02-21T07:06:39.576Z",
+  "price": null,
+  "change": null,
+  "changePercent": -0.4,
+  "volume": 139059091,
+  "high": null,
+  "low": null,
+  "open": null,
+  "prevClose": null,
+  "marketCap": null,
+  "pe": null,
+  "eps": null,
+  "error": "Price not found - check debug HTML in cache/"
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "price": 104.6,
+    "estimated_value": 100,
+    "real_value": 104.6,
+    "diff_percentage": "4.60"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "price": 69.44,
+    "estimated_value": 100,
+    "real_value": 69.44,
+    "diff_percentage": "-30.56"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "price": 138.82,
+    "estimated_value": 100,
+    "real_value": 138.82,
+    "diff_percentage": "38.82"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "price": 125.33,
+    "estimated_value": 100,
+    "real_value": 125.33,
+    "diff_percentage": "25.33"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "price": 146.86,
+    "estimated_value": 100,
+    "real_value": 146.86,
+    "diff_percentage": "46.86"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 23709.84,
+    "estimated_value": 26080.82,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-16",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 23900.11,
+    "estimated_value": 26290.12,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-17",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 23882.82,
+    "estimated_value": 26271.1,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-21",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 23773.64,
+    "estimated_value": 26151,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "timestamp": "2026-02-21T07:01:52.938Z",
+    "price": 0.4,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": null
+  },
+  {
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "timestamp": "2026-02-21T07:05:12.174Z",
+    "price": null,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": "Price not found - check debug HTML in cache/"
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "JKH",
+    "name": "John Keells Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "JKH",
+    "name": "John Keells Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "JKH",
+    "name": "John Keells Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "JKH",
+    "name": "John Keells Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  }
+]

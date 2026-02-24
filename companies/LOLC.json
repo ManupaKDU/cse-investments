@@ -1,0 +1,168 @@
+[
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "price": 148.19,
+    "estimated_value": 100,
+    "real_value": 148.19,
+    "diff_percentage": "48.19"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "price": 50.89,
+    "estimated_value": 100,
+    "real_value": 50.89,
+    "diff_percentage": "-49.11"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "price": 63.39,
+    "estimated_value": 100,
+    "real_value": 63.39,
+    "diff_percentage": "-36.61"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "price": 134.71,
+    "estimated_value": 100,
+    "real_value": 134.71,
+    "diff_percentage": "34.71"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "price": 106.25,
+    "estimated_value": 100,
+    "real_value": 106.25,
+    "diff_percentage": "6.25"
+  },
+  {
+    "date": "2026-02-15",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 23709.84,
+    "estimated_value": 26080.82,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-16",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 23900.11,
+    "estimated_value": 26290.12,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-17",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 23882.82,
+    "estimated_value": 26271.1,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "date": "2026-02-21",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 23773.64,
+    "estimated_value": 26151,
+    "diff_percentage": "-9.09"
+  },
+  {
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "timestamp": "2026-02-21T07:02:28.753Z",
+    "price": 0.4,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": null
+  },
+  {
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "timestamp": "2026-02-21T07:07:21.944Z",
+    "price": null,
+    "change": null,
+    "changePercent": -0.4,
+    "volume": 139059091,
+    "high": null,
+    "low": null,
+    "open": null,
+    "prevClose": null,
+    "marketCap": null,
+    "pe": null,
+    "eps": null,
+    "error": "Price not found - check debug HTML in cache/"
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-23",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings PLC",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  },
+  {
+    "date": "2026-02-24",
+    "symbol": "LOLC",
+    "name": "LOLC Holdings",
+    "price": 0,
+    "estimated_value": 0,
+    "diff_percentage": 0,
+    "decision": "N/A",
+    "reasoning": ""
+  }
+]

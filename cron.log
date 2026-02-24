@@ -1,0 +1,130 @@
+Running for date: 2026-02-16
+Searching for JKH...
+Captured JKH: 23900.11
+Searching for COMB...
+Captured COMB: 23900.11
+Searching for SAMP...
+Captured SAMP: 23900.11
+Searching for LOLC...
+Captured LOLC: 23900.11
+Searching for DIAL...
+Captured DIAL: 23900.11
+PDF Report generated at /home/manupa/Openclawprojects/cse-investments/daily_report.pdf
+Sending PDF to Telegram...
+PDF sent successfully!
+Running for date: 2026-02-17
+Searching for JKH...
+Captured JKH: 23882.82
+Searching for COMB...
+Captured COMB: 23882.82
+Searching for SAMP...
+Captured SAMP: 23882.82
+Searching for LOLC...
+Captured LOLC: 23882.82
+Searching for DIAL...
+Captured DIAL: 23882.82
+PDF Report generated at /home/manupa/Openclawprojects/cse-investments/daily_report.pdf
+Sending PDF to Telegram...
+PDF sent successfully!
+
+🚀 CSE Investments — running for date: 2026-02-22
+
+📡 Calling Decision API for scraping + analysis...
+⏳ This may take up to 30 minutes (API handles scraping + AI decision)...
+
+📦 API returned 1 item(s). Processing...
+
+⚠️  Could not match API entry to a tracked company. Raw item: {"status":"error","detail":"Message: \nStacktrace:\n#0 0x558546dd94ba <unknown>\n#1 0x558546842492 <unknown>\n#2 0x5585468979b6 <unknown>\n#3 0x558546897bf1 <unknown>\n#4 0x5585468e34d4 <unknown>\n#5 0x5585468e0700 <unknown>\n#6 0x5585468896a2 <unknown>\n#7 0x55854688a491 <unknown>\n#8 0x558546d9f479 <unknown>\n#9 0x558546da2391 <unknown>\n#10 0x558546d8ba89 <unknown>\n#11 0x558546da2f4e <unknown>\n#12 0x558546d72070 <unknown>\n#13 0x558546dc6ca8 <unknown>\n#14 0x558546dc6e78 <unknown>\n#15 0x558546dd8828 <unknown>\n#16 0x7f7a2c80caa4 <unknown>\n#17 0x7f7a2c899a64 __clone\n"}
+❌ No companies were successfully matched from the API response. Check warnings above.
+
+🚀 CSE Investments — running for date: 2026-02-23
+
+📡 Calling Decision API for scraping + analysis...
+⏳ This may take up to 30 minutes (API handles scraping + AI decision)...
+extractStructuredDataFromText: no parseable data found in response.
+Raw API response: I cannot directly scrape real-time stock prices from CSE.lk or any live market site (because that would require real-time access to their data/API beyond what’s available in search results). However, I can use available market summary and indexed pricing sources to provide current market context and analysis for major companies listed on the Colombo Stock Exchange (CSE) along with investment commentary based on recent data trends.
+Here’s a market snapshot and analysis based on the latest available information (as of 23 February 2026, Sri Lanka time):
+📈 Market Overview — Colombo Stock Exchange (CSE)
+✔️ The CSE All Share Index closed largely flat at 23,783.02 points today, with a small gain of 0.04%. This suggests overall market sentiment is cautious but steady.
+Business Recorder
+
+✔️ Trading volume was lower, indicating subdued market participation.
+Business Recorder
+
+✔️ Foreign investors continue to be net sellers, while domestic investors are net buyers—a pattern seen in other sessions too.
+Business Recorder
+
+✔️ Recently, the CSE All-Share Index rose to 23,709.84 showing mild upward momentum in utilities and industrials.
+Business Recorder
+Overall, the market appears to be trending sideways with moderate upside potential, but with low volume and foreign selling pressure—typical of frontier/ emerging markets.
+📊 Selected Major Stocks & Context
+Below are major companies that are widely tracked on the CSE, along with indicative price levels from publicly indexed sources like TradingView and Simply Wall St.
+Note: Exact live prices fluctuate throughout the trading session, and the below should be treated as latest snapshot estimates, not real-time official quotes.
+1. Commercial Bank of Ceylon PLC (COMB.N0000)
+Price (approx): ~225 LKR
+TradingView
+Dividend Yield: ~2.4%
+TradingView
+1-Year Return: ~+70%
+TradingView
+Analysis:
+Strong performance and large market cap. Banking sector improvement + earnings resilience could support further gains. Relatively attractive yield for local investors.
+2. Ceylon Tobacco Company PLC (CTC.N0000)
+Price (approx): ~1,751 LKR
+TradingView
+Dividend Yield: ~8.9%
+TradingView
+Analysis:
+Dominant consumer staple with high dividend yield—often defensive in volatile markets. Valuation may be rich; watch regulatory and excise tax risks.
+3. Dialog Axiata PLC (DIAL.N0000)
+Price (approx): ~33.5 LKR
+TradingView
+1-Year Return: ~+82%
+TradingView
+Analysis:
+High historical return; telecom remains a core sector. Valuation looks reasonable with potential growth from data services. Larger capital needed for long-term rewards.
+4. John Keells Holdings PLC (JKH.N0000)
+Market context only (no live price from search)
+Ranked among largest by market cap.
+Simply Wall St
+Analysis:
+Highly diversified conglomerate—good hedge across sectors. Useful for long-term holders seeking stability and dividend income.
+📊 Sector & Market Themes
+🏦 Banking & Finance
+Banking stocks like COMB and HNB have shown relative strength, supported by credit growth and stabilization. Institutional earnings data points to recovery in financial performance.
+Innovest Investments
+🏭 Consumer & Staples
+CTC remains a staple choice due to stable markets and high dividends. Consumer demand resilience tends to benefit such stocks.
+⚡ Utilities & Industrials
+Recent sessions saw gains in utilities and industrial names, indicating rotation into defensive and infrastructure-linked equities.
+Business Recorder
+📉 Foreign vs Domestic Flow
+Foreign selling with domestic buying signals local confidence tempered by cautious offshore sentiment.
+📊 Investment Analysis — Summary
+Stock Outlook Risk/Reward Notes
+Commercial Bank of Ceylon Positive Medium Solid bank fundamentals, growth + yield
+Ceylon Tobacco Company Neutral-Positive Medium-High High yield but regulatory risk
+Dialog Axiata Positive High Growth telecom in expanding digital space
+John Keells Holdings Long-Term Core Medium Diversified base
+📌 Investment Considerations
+Bullish Drivers
+Attractive valuation vs regional markets.
+Innovest Investments
+Strong earnings rebound in key sectors.
+Innovest Investments
+Stable currency and policy reforms boosting investor confidence.
+Innovest Investments
+Risks
+Lower liquidity compared to major global exchanges.
+Small market depth means higher price volatility.
+Foreign capital outflows can impact sentiment.
+📉 Final Recommendation (General)
+Long-Term Strategy (3–5 years):
+Core holdings: Larger banks, consumer staples, diversified conglomerates.
+Reinvest dividends and use fundamental screening (P/E, ROE).
+Short-Term / Tactical:
+Focus on liquidity & volume leadership to manage trade execution risk.
+Monitor macro triggers like inflation news & CSE sessions for volatility.
+If you want, I can generate a portfolio view with risk scores and valuation metrics (P/E, ROE, dividend yield) for these stocks using the CSE API client in code, or help you build your own watchlist automation.
+❌ Failed to fetch data from API: API returned an unparseable response — see raw response above.
+❌ Failed to fetch data from API: API returned an unparseable response — see raw response above.
